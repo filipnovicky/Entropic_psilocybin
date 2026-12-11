@@ -15,8 +15,8 @@ listening). 429 recordings in total.
 
 | Notebook | What it does |
 |---|---|
-| [`microstates.ipynb`](microstates.ipynb) | Quality control, statistics and Figure 1, from the MICROSTATELAB exports |
-| [`approximate_entropy.ipynb`](approximate_entropy.ipynb) | ApEn implementation, statistics and Figure 2 |
+| [`microstates.ipynb`](microstates.ipynb) | Quality control, statistics (including the explained-variance tests of Supplementary Table S6) and Figure 1, from the MICROSTATELAB exports |
+| [`approximate_entropy.ipynb`](approximate_entropy.ipynb) | ApEn implementation, statistics, Figure 2 and Supplementary Figure S1 |
 
 Both are self-contained — all code lives in the notebooks themselves — and both
 read only from `data/` and `results/`, so they run end to end without the raw
@@ -57,7 +57,8 @@ confirmed.
   (`data/apen_complete_case.csv`) and the two agree.
 - **Microstate quality control.** An individual topography sharing less than
   60% variance with its reference is dropped for that participant, along with
-  the aggregate metrics that sum over all four microstates.
+  the aggregate metrics computed over all four microstates (total occurrence
+  and mean duration of all segments).
 
 ## Recomputing approximate entropy
 
@@ -71,8 +72,8 @@ and set `RECOMPUTE = True` in the configuration cell of
 ## Layout
 
 ```
-microstates.ipynb          quality control, statistics, Figure 1
-approximate_entropy.ipynb  ApEn implementation, statistics, Figure 2
+microstates.ipynb          quality control, statistics, Figure 1, Table S6
+approximate_entropy.ipynb  ApEn implementation, statistics, Figure 2, Figure S1
 data/                      everything the notebooks read
 results/                   statistics tables (generated)
 figures/                   figures (generated)

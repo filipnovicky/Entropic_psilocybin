@@ -4,7 +4,7 @@ Supporting code and derived data for
 
 > Novický, F., Stoliker, D., Razi, A. & Zeldenrust, F.
 > *EEG microstates change more rapidly and approximate entropy
->  increases under acute psilocybin*
+>  increases under the acute effect of psilocybin*
 
 The analyses run on the PsiConnect dataset: 63 participants recorded in a
 baseline session and again ~150 min after 19 mg of psilocybin, in four
